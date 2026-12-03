@@ -1,0 +1,32 @@
+[
+  {
+    "titulo": "Constitution of the United States · Articles I–VII",
+    "classe": "transcrição NARA",
+    "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+    "arquivo": "constitution-transcript.html",
+    "sha256": "588ebeb98e33eff2dbb502ce07a004e68773161d8eafb489f67ae6b9950f724e",
+    "bytes": 70555,
+    "coletado_em": "2026-12-03T13:14:11.834160+00:00",
+    "edicao": null
+  },
+  {
+    "titulo": "Bill of Rights · Emendas I–X",
+    "classe": "transcrição NARA",
+    "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+    "arquivo": "bill-of-rights-transcript.html",
+    "sha256": "d9d1d5a2f6f7f50408a0a2ac6263cbc12a3f962e06d95e6325b3d1ef6d0221ec",
+    "bytes": 47279,
+    "coletado_em": "2026-12-03T13:14:11.786873+00:00",
+    "edicao": null
+  },
+  {
+    "titulo": "Emendas XI–XXVII",
+    "classe": "transcrição NARA",
+    "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+    "arquivo": "amendments-11-27.html",
+    "sha256": "ddf2d8f82e79b5d9e5a70cc1d2902f6329b9afd097f6631890a64ea9c19ec301",
+    "bytes": 57662,
+    "coletado_em": "2026-12-03T13:14:11.864610+00:00",
+    "edicao": null
+  }
+]

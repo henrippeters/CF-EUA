@@ -1,26 +1,26 @@
 {
   "https://www.archives.gov/founding-docs/constitution-transcript": {
     "titulo": "Constitution of the United States · Articles I–VII",
-    "sha256": "03407f8a3d106e16b2daf18df0082373ff10a3e38d6eff64e5958926e57a1ddf",
-    "sha256_anterior": "3fba4fa6dda19f1349ac0d90513b206e91aa723be6606da07a5dae80c453f44f",
-    "arquivo": "acompanhamento/originais/03407f8a3d106e16b2daf18df0082373ff10a3e38d6eff64e5958926e57a1ddf.html",
-    "data_observacao": "2026-12-06",
+    "sha256": "21c48b3e11c145f39dff8a637912e056477f804cb06fd0edfae06e0a83f9a2e4",
+    "sha256_anterior": "03407f8a3d106e16b2daf18df0082373ff10a3e38d6eff64e5958926e57a1ddf",
+    "arquivo": "acompanhamento/originais/21c48b3e11c145f39dff8a637912e056477f804cb06fd0edfae06e0a83f9a2e4.html",
+    "data_observacao": "2026-12-07",
     "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www.archives.gov/founding-docs/bill-of-rights-transcript": {
     "titulo": "Bill of Rights · Emendas I–X",
-    "sha256": "c9db71012bed5723d9b4a41124af540ab508359f08cde975286fa78915343906",
-    "sha256_anterior": "02706d50a329f349558e4cc1ff54b44d5a1b33b6baa659aa17be64590540fc3b",
-    "arquivo": "acompanhamento/originais/c9db71012bed5723d9b4a41124af540ab508359f08cde975286fa78915343906.html",
-    "data_observacao": "2026-12-06",
+    "sha256": "1757e29433aa607ec5667b9baee4c86de0a794eca286d3df5b3306751078425e",
+    "sha256_anterior": "c9db71012bed5723d9b4a41124af540ab508359f08cde975286fa78915343906",
+    "arquivo": "acompanhamento/originais/1757e29433aa607ec5667b9baee4c86de0a794eca286d3df5b3306751078425e.html",
+    "data_observacao": "2026-12-07",
     "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www.archives.gov/founding-docs/amendments-11-27": {
     "titulo": "Emendas XI–XXVII",
-    "sha256": "cb2263e9339f4b509b9d42accd93c52104681f48130d59cc271f5867a7d10671",
-    "sha256_anterior": "d19e762ee616667cb5392530506486b1a8715b17bad3b4824ff838a1458e4d27",
-    "arquivo": "acompanhamento/originais/cb2263e9339f4b509b9d42accd93c52104681f48130d59cc271f5867a7d10671.html",
-    "data_observacao": "2026-12-06",
+    "sha256": "3de28108884768947bce0f2e80e8b82ba3c2c26d2480eaad6d7d92984f419dcf",
+    "sha256_anterior": "cb2263e9339f4b509b9d42accd93c52104681f48130d59cc271f5867a7d10671",
+    "arquivo": "acompanhamento/originais/3de28108884768947bce0f2e80e8b82ba3c2c26d2480eaad6d7d92984f419dcf.html",
+    "data_observacao": "2026-12-07",
     "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   }
 }

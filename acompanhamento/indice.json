@@ -9,18 +9,18 @@
   },
   "https://www.archives.gov/founding-docs/bill-of-rights-transcript": {
     "titulo": "Bill of Rights · Amendments I–X",
-    "sha256": "ba508cbab35da870c96a80bb9f53ade0592f91ee4bb9cf9b06d750e13986c5d7",
-    "sha256_anterior": "ae0ec53ed860050410c43e8a9946ac8a4ed374818412d3c6949de75ed65d4cc5",
-    "arquivo": "acompanhamento/originais/ba508cbab35da870c96a80bb9f53ade0592f91ee4bb9cf9b06d750e13986c5d7.html",
-    "data_observacao": "2026-12-28",
+    "sha256": "d24c4515c9eb99e6a598b264d662fcde8e5fe17f81590c544a9762c2063a3f56",
+    "sha256_anterior": "ba508cbab35da870c96a80bb9f53ade0592f91ee4bb9cf9b06d750e13986c5d7",
+    "arquivo": "acompanhamento/originais/d24c4515c9eb99e6a598b264d662fcde8e5fe17f81590c544a9762c2063a3f56.html",
+    "data_observacao": "2026-12-29",
     "situacao": "Archived copy; temporal verification pending"
   },
   "https://www.archives.gov/founding-docs/amendments-11-27": {
     "titulo": "Amendments XI–XXVII",
-    "sha256": "38300edda3fa084dd72ace329546875f012519ae602d3a38b3b4bb1165d1d437",
-    "sha256_anterior": "b79c97480c965d90ec153f7b7a2eb7366359fe202bd34ba21e82d7b2bf89ed84",
-    "arquivo": "acompanhamento/originais/38300edda3fa084dd72ace329546875f012519ae602d3a38b3b4bb1165d1d437.html",
-    "data_observacao": "2026-12-28",
+    "sha256": "8d5a189efd58c42c0126e4ab6e0e9e79d90748f6048372eef965f8f2024cef96",
+    "sha256_anterior": "38300edda3fa084dd72ace329546875f012519ae602d3a38b3b4bb1165d1d437",
+    "arquivo": "acompanhamento/originais/8d5a189efd58c42c0126e4ab6e0e9e79d90748f6048372eef965f8f2024cef96.html",
+    "data_observacao": "2026-12-29",
     "situacao": "Archived copy; temporal verification pending"
   }
 }

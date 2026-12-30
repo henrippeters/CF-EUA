@@ -1,18 +1,18 @@
 {
   "https://www.archives.gov/founding-docs/constitution-transcript": {
     "titulo": "Constitution of the United States · Articles I–VII",
-    "sha256": "64734782192c99589508ab812efc4061953a5378fbe574502a4ec7c26defbc97",
-    "sha256_anterior": "ce15de0de1ed7c1b588a4faea5744277575180ad49ed24abc2d78ee2a5c877a0",
-    "arquivo": "acompanhamento/originais/64734782192c99589508ab812efc4061953a5378fbe574502a4ec7c26defbc97.html",
-    "data_observacao": "2026-12-28",
+    "sha256": "c5306bbd7bb069b0a3933d53298b7775a8498ad5043ffbb3f4d79a9a8219e843",
+    "sha256_anterior": "64734782192c99589508ab812efc4061953a5378fbe574502a4ec7c26defbc97",
+    "arquivo": "acompanhamento/originais/c5306bbd7bb069b0a3933d53298b7775a8498ad5043ffbb3f4d79a9a8219e843.html",
+    "data_observacao": "2026-12-30",
     "situacao": "Archived copy; temporal verification pending"
   },
   "https://www.archives.gov/founding-docs/bill-of-rights-transcript": {
     "titulo": "Bill of Rights · Amendments I–X",
-    "sha256": "d24c4515c9eb99e6a598b264d662fcde8e5fe17f81590c544a9762c2063a3f56",
-    "sha256_anterior": "ba508cbab35da870c96a80bb9f53ade0592f91ee4bb9cf9b06d750e13986c5d7",
-    "arquivo": "acompanhamento/originais/d24c4515c9eb99e6a598b264d662fcde8e5fe17f81590c544a9762c2063a3f56.html",
-    "data_observacao": "2026-12-29",
+    "sha256": "2719753e4b745ad2659adc2ce1b159795031245726850a649599633f9e306afc",
+    "sha256_anterior": "d24c4515c9eb99e6a598b264d662fcde8e5fe17f81590c544a9762c2063a3f56",
+    "arquivo": "acompanhamento/originais/2719753e4b745ad2659adc2ce1b159795031245726850a649599633f9e306afc.html",
+    "data_observacao": "2026-12-30",
     "situacao": "Archived copy; temporal verification pending"
   },
   "https://www.archives.gov/founding-docs/amendments-11-27": {

@@ -1,26 +1,26 @@
 {
   "https://www.archives.gov/founding-docs/constitution-transcript": {
     "titulo": "Constitution of the United States · Articles I–VII",
-    "sha256": "c5306bbd7bb069b0a3933d53298b7775a8498ad5043ffbb3f4d79a9a8219e843",
-    "sha256_anterior": "64734782192c99589508ab812efc4061953a5378fbe574502a4ec7c26defbc97",
-    "arquivo": "acompanhamento/originais/c5306bbd7bb069b0a3933d53298b7775a8498ad5043ffbb3f4d79a9a8219e843.html",
-    "data_observacao": "2026-12-30",
+    "sha256": "1ce7ba247929f05bf652b174969bfcaa402d24e7dacfebd365587df955fc2f93",
+    "sha256_anterior": "c5306bbd7bb069b0a3933d53298b7775a8498ad5043ffbb3f4d79a9a8219e843",
+    "arquivo": "acompanhamento/originais/1ce7ba247929f05bf652b174969bfcaa402d24e7dacfebd365587df955fc2f93.html",
+    "data_observacao": "2026-12-31",
     "situacao": "Archived copy; temporal verification pending"
   },
   "https://www.archives.gov/founding-docs/bill-of-rights-transcript": {
     "titulo": "Bill of Rights · Amendments I–X",
-    "sha256": "2719753e4b745ad2659adc2ce1b159795031245726850a649599633f9e306afc",
-    "sha256_anterior": "d24c4515c9eb99e6a598b264d662fcde8e5fe17f81590c544a9762c2063a3f56",
-    "arquivo": "acompanhamento/originais/2719753e4b745ad2659adc2ce1b159795031245726850a649599633f9e306afc.html",
-    "data_observacao": "2026-12-30",
+    "sha256": "562bdbc96f16cc8c34a7ade091ca7836f91066eccc644be29c7ef947ece93447",
+    "sha256_anterior": "2719753e4b745ad2659adc2ce1b159795031245726850a649599633f9e306afc",
+    "arquivo": "acompanhamento/originais/562bdbc96f16cc8c34a7ade091ca7836f91066eccc644be29c7ef947ece93447.html",
+    "data_observacao": "2026-12-31",
     "situacao": "Archived copy; temporal verification pending"
   },
   "https://www.archives.gov/founding-docs/amendments-11-27": {
     "titulo": "Amendments XI–XXVII",
-    "sha256": "8d5a189efd58c42c0126e4ab6e0e9e79d90748f6048372eef965f8f2024cef96",
-    "sha256_anterior": "38300edda3fa084dd72ace329546875f012519ae602d3a38b3b4bb1165d1d437",
-    "arquivo": "acompanhamento/originais/8d5a189efd58c42c0126e4ab6e0e9e79d90748f6048372eef965f8f2024cef96.html",
-    "data_observacao": "2026-12-29",
+    "sha256": "64d9d272a2bff3a02d315673f54441f239e2aee6cf2df9bbfaaed26eb476d073",
+    "sha256_anterior": "8d5a189efd58c42c0126e4ab6e0e9e79d90748f6048372eef965f8f2024cef96",
+    "arquivo": "acompanhamento/originais/64d9d272a2bff3a02d315673f54441f239e2aee6cf2df9bbfaaed26eb476d073.html",
+    "data_observacao": "2026-12-31",
     "situacao": "Archived copy; temporal verification pending"
   }
 }
